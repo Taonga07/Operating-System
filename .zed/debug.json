@@ -1,0 +1,15 @@
+[
+  {
+    "label": "Debug native binary",
+    "build": {
+      "command": "make debug",
+      "cwd": "$ZED_WORKTREE_ROOT",
+    },
+    "program": "$ZED_WORKTREE_ROOT/build/kernel.elf",
+    "request": "launch",
+    "adapter": "GDB",
+    "gdb_path": "riscv64-unknown-elf-gdb",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "autorun": ["target remote localhost:1234"],
+  },
+]
